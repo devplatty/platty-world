@@ -1,0 +1,17 @@
+INSTRUÇÕES PARA BAIXAR GLOBE.GL
+
+Para que o plugin funcione corretamente e seja aprovado no WordPress.org,
+você precisa baixar a biblioteca Globe.gl e colocá-la nesta pasta.
+
+1. Acesse: https://github.com/vasturiano/globe.gl/releases
+2. Baixe a versão mais recente do arquivo "globe.gl.min.js"
+3. Coloque o arquivo nesta pasta com o nome "globe.gl.min.js"
+
+Ou use o CDN para baixar diretamente:
+https://cdn.jsdelivr.net/npm/globe.gl@2.27.1/dist/globe.gl.min.js
+
+O arquivo deve ficar em:
+/assets/js/libs/globe.gl.min.js
+
+IMPORTANTE: O WordPress.org não permite carregar bibliotecas de CDNs externos,
+por isso é obrigatório incluir o arquivo localmente no plugin.

@@ -1,0 +1,161 @@
+/**
+ * Platty World Admin Styles
+ */
+
+/* Layout da página admin */
+.platty-world-admin-container {
+    display: flex;
+    flex-wrap: wrap;
+    margin: 20px 0;
+}
+
+.platty-world-admin-sidebar {
+    flex: 0 0 350px;
+    margin-right: 20px;
+}
+
+.platty-world-admin-content {
+    flex: 1;
+    min-width: 500px;
+}
+
+@media screen and (max-width: 782px) {
+    .platty-world-admin-container {
+        flex-direction: column;
+    }
+    
+    .platty-world-admin-sidebar,
+    .platty-world-admin-content {
+        flex: 1 0 100%;
+        margin-right: 0;
+        min-width: auto;
+    }
+}
+
+/* Formulário */
+#platty-world-add-point-form.no-js {
+    opacity: 0.5;
+}
+
+body.js-enabled #platty-world-add-point-form.no-js {
+    opacity: 1;
+}
+
+#platty-world-form-loading {
+    padding: 10px;
+    background: #f7f7f7;
+    border-left: 4px solid #ccc;
+    margin-bottom: 15px;
+}
+
+/* Tabela de pontos */
+#platty-world-points-table .actions {
+    white-space: nowrap;
+}
+
+#platty-world-points-table .actions .button {
+    margin-right: 5px;
+}
+
+/* Preview do globo */
+#platty-world-preview {
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+/* Campos de exportação */
+#platty-world-export-output {
+    margin-top: 10px;
+}
+
+.postbox .hndle{
+    margin: 1em .5em!important
+}
+
+.description {
+    font-size: 12px;
+    color: #666;
+    font-style: italic;
+    display: block;
+    margin-top: -8px;
+}
+
+/* Importar/Exportar */
+#platty-world-export-data {
+    font-family: monospace;
+    resize: vertical;
+}
+
+/* Regras responsivas */
+@media screen and (max-width: 1200px) {
+    .platty-world-admin-container {
+        flex-direction: column;
+    }
+    
+    .platty-world-admin-sidebar,
+    .platty-world-admin-content {
+        flex: 1 1 100%;
+        min-width: auto;
+    }
+}
+
+/* Notificações administrativas personalizadas */
+.platty-world-admin-notice {
+    margin: 15px 0;
+    animation: fadeIn 0.3s ease-in;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.platty-world-admin-notice.notice-success {
+    border-left-color: #46b450;
+}
+
+.platty-world-admin-notice.notice-error {
+    border-left-color: #dc3232;
+}
+
+/* Títulos com botões */
+.hndle .page-title-action {
+    margin-left: 10px;
+    font-size: 12px;
+    vertical-align: middle;
+}
+
+/* Efeito de destaque no formulário */
+@keyframes highlight-form {
+    0% { background-color: #ffffff; }
+    50% { background-color: #e5f5fa; }
+    100% { background-color: #ffffff; }
+}
+
+.highlight-form {
+    animation: highlight-form 1.5s ease;
+    box-shadow: 0 0 10px rgba(0, 124, 186, 0.3);
+}
+
+/* Melhorias para a tabela de pontos */
+#platty-world-points-table td {
+    vertical-align: middle;
+}
+
+#platty-world-points-table .actions .button {
+    margin: 2px;
+}
+
+/* Estilo responsivo para tabelas */
+@media screen and (max-width: 782px) {
+    .wp-list-table tr:not(.inline-edit-row):not(.no-items) td:not(.column-primary)::before {
+        font-weight: 600;
+    }
+}
+
+/* Melhorias para a pré-visualização do globo */
+#platty-world-preview {
+    min-height: 400px;
+    border: 1px solid #ddd;
+    border-radius: 3px;
+} 
